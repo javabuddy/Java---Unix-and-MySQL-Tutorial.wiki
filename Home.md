@@ -8,6 +8,7 @@ This page is collection of useful things for programmer in this big internet. ha
 * [Spring](http://www.springsource.org/)
 * [Apache Struts](http://struts.apache.org/)
 * [Guava](http://code.google.com/p/guava-libraries/)
+* [Javarevisited](http://javarevisited.blogspot.com/)
 
 **Frequently Use UNIX command Examples**
 ***
