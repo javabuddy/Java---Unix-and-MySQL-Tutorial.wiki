@@ -9,6 +9,7 @@ This page is collection of useful things for programmer in this big internet. ha
 * [Apache Struts](http://struts.apache.org/)
 * [Guava](http://code.google.com/p/guava-libraries/)
 * [Javarevisited](http://javarevisited.blogspot.com/)
+* [Java67 Blog](http://java67.blogspot.com/)
 
 **Frequently Use UNIX command Examples**
 ***
