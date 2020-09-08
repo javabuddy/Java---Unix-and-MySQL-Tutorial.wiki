@@ -17,3 +17,6 @@ This page is collection of useful things for programmer in this big internet. ha
 command which I want to remember while working in Linux host:
 * [Unix find command examples](http://javarevisited.blogspot.com/2011/03/10-find-command-in-unix-examples-basic.html)
 * [10 grep command examples in Unix](http://javarevisited.blogspot.com/2011/06/10-examples-of-grep-command-in-unix-and.html)
+
+**FREE Programming Resources**
+*[10 Free Database and SQL Courses for Beginners](https://medium.com/javarevisited/7-free-courses-to-learn-database-and-sql-for-programmers-and-data-scientist-e7ae19514ed2)*
